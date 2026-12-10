@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "id": "glm-5.4",
+      "object": "model",
+      "owned_by": "z-ai",
+      "describedby": [
+        {
+          "mediaType": "application/json",
+          "digest": "sha256:35a4bb2ba464614d38983246821b11b61dcf94b943864d6f8eb81fc111f33caa",
+          "size": 1314,
+          "data": "ewogICIkc2NoZW1hIjogImh0dHBzOi8vMHhjb3B5LmdpdGh1Yi5pby9tb2RlbHMtbWV0YWRhdGEvc2NoZW1hcy9mYWN0cy52MC5qc29uIiwKICAibGF5ZXIiOiAibW9kZWwiLAogICJhc19vZiI6ICIyMDI2LTEyLTAyIiwKICAic2NvcGUiOiB7CiAgICAicHJvdmlkZXIiOiAiei1haSIsCiAgICAibW9kZWwiOiAiZ2xtLTUuNCIKICB9LAogICJpZGVudGl0eSI6IHsKICAgICJrbm93bGVkZ2VfY3V0b2ZmIjogIjIwMjYtMDQtMzAiLAogICAgInNvdXJjZSI6ICJodHRwczovL2RvY3MuYmlnbW9kZWwuY24iLAogICAgImJhc2lzIjogImFzc3VtZWQiLAogICAgIm5vdGUiOiAiaWxsdXN0cmF0aXZlIGZpeHR1cmU7IHZhbHVlcyBhcmUgYSBzaGFwZSBleGFtcGxlLCBub3QgYSB2ZW5kb3ItcHVibGlzaGVkIGZhY3RzIGRvY3VtZW50IgogIH0sCiAgImxpbWl0IjogewogICAgImNvbnRleHQiOiAxMzEwNzIsCiAgICAib3V0cHV0IjogODE5MiwKICAgICJzb3VyY2UiOiAiaHR0cHM6Ly9kb2NzLmJpZ21vZGVsLmNuIiwKICAgICJiYXNpcyI6ICJhc3N1bWVkIiwKICAgICJub3RlIjogImlsbHVzdHJhdGl2ZSBmaXh0dXJlOyB2YWx1ZXMgYXJlIGEgc2hhcGUgZXhhbXBsZSwgbm90IGEgdmVuZG9yLXB1Ymxpc2hlZCBmYWN0cyBkb2N1bWVudCIKICB9LAogICJtb2RhbGl0aWVzIjogewogICAgImlucHV0IjogWwogICAgICAidGV4dCIsCiAgICAgICJpbWFnZSIKICAgIF0sCiAgICAib3V0cHV0IjogWwogICAgICAidGV4dCIKICAgIF0sCiAgICAic291cmNlIjogImh0dHBzOi8vZG9jcy5iaWdtb2RlbC5jbiIsCiAgICAiYmFzaXMiOiAiYXNzdW1lZCIKICB9LAogICJjYXBhYmlsaXRpZXMiOiBbCiAgICAic3RyZWFtaW5nIiwKICAgICJzdHJ1Y3R1cmVkX291dHB1dHMiLAogICAgImZ1bmN0aW9uX2NhbGxpbmciLAogICAgImZpbGVfc2VhcmNoIiwKICAgICJpbWFnZV9pbnB1dCIsCiAgICAid2ViX3NlYXJjaCIsCiAgICAicHJvbXB0X2NhY2hpbmciCiAgXSwKICAicmVhc29uaW5nIjogewogICAgInBhcmFtIjogIi9yZWFzb25pbmcvZWZmb3J0IiwKICAgICJsZXZlbHMiOiBbCiAgICAgICJsb3ciLAogICAgICAibWVkaXVtIiwKICAgICAgImhpZ2giLAogICAgICAieGhpZ2giLAogICAgICAibWF4IgogICAgXSwKICAgICJkZWZhdWx0IjogIm1lZGl1bSIsCiAgICAic291cmNlIjogImh0dHBzOi8vZG9jcy5iaWdtb2RlbC5jbiIsCiAgICAiYmFzaXMiOiAiYXNzdW1lZCIsCiAgICAiY2FuX2Rpc2FibGUiOiBmYWxzZSwKICAgICJub3RlIjogIlRoZSBkb2N1bWVudGVkIGxldmVscyBkbyBub3QgaW5jbHVkZSBub25lLiIKICB9Cn0K"
+        }
+      ]
+    }
+  ]
+}
